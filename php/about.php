@@ -1,3 +1,4 @@
+<?php require __DIR__ . '/includes/lib.php'; $u = me(); ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,17 +7,23 @@
 <title>About · My Dear Doll</title>
 <meta name="description" content="My Dear Doll: shopping store for people who enjoy good lolita fashion.">
 <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="card">
   <span class="logo script">Dear Doll...</span>
   <p class="sub">"My Dressup darling"</p>
   <nav aria-label="Main">
-    <a href="index.html">Home</a>
-    <a href="about.html" class="on" aria-current="page">About our store</a>
-    <a href="shop.html">Shop all</a>
-    <a href="magazine.html">Magazine</a>
+    <a href="index.php">Home</a>
+    <a href="about.php" class="on" aria-current="page">About our store</a>
+    <a href="shop.php">Shop all</a>
+    <?php if ($u): ?>
+    <a href="account.php">Account</a>
+    <form method="post" action="logout.php" style="display:contents"><input type="hidden" name="t" value="<?= h(csrf()) ?>"><button class="chip" type="submit">Log out</button></form>
+    <?php else: ?>
+    <a href="login.php">Log in</a>
+    <?php endif; ?>
+    <a href="magazine.php">Magazine</a>
   </nav>
 </header>
 <main class="page on card">
