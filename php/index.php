@@ -6,7 +6,7 @@
 <title>My Dear Doll</title>
 <meta name="description" content="My Dear Doll: soft coquette, lolita, pastel and gothic dresses with a ryousangata mood.">
 <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <header class="card">
